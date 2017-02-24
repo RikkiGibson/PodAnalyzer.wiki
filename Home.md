@@ -1,7 +1,7 @@
 ## Diagnostic rules
 - Property is assigned to itself ☑️
 - Getter-only property is never assigned to ☑️
-- Constructor parameter is never used ⬛️
+- Constructor parameter is never used ☑️
 
 ## Code fixes
 - Generate constructor ☑️
