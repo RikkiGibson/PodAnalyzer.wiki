@@ -5,4 +5,8 @@
 
 ## Code fixes
 - Generate constructor ☑️
-- Convert object initializer to constructor call (stretch goal--might be tricky)
+- Convert object initializer to constructor call (stretch goal--might be tricky) 🎉  ☑️
+
+## More to-do
+- Support structs ⬛️
+- Nicer line breaks and indents on parameter and argument lists ⬛️
